@@ -12,6 +12,6 @@
     * [Names](2.8. Names)
     * [Boss Monsters](2.9. Boss Monsters)
     * [All Monsters](2.A. All Monsters)
-
+    * [Game Mechanics](2.B. Game Mechanics)
 
  
