@@ -13,5 +13,5 @@
     * [Boss Monsters](2.9. Boss Monsters)
     * [All Monsters](2.A. All Monsters)
     * [Game Mechanics](2.B. Game Mechanics)
-
+    * [Skills](2.C. Skills)
  
