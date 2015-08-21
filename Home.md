@@ -4,7 +4,7 @@ Here's a quick guide on [**How to Contribute**](https://github.com/ttgmichael/En
 
 Check the [**Reference**](https://github.com/ttgmichael/EnglishTranslation/wiki/2.%20Reference) on the right for terms used in TOS.
 
-For the meantime, please use the [**Issues**](https://github.com/ttgmichael/EnglishTranslation/issues) menu on the right to for discussions, suggestions, and feedbacks.
+For the meantime, please use the [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) menu on the right to for discussions, suggestions, and feedbacks.
 
 
 
