@@ -11,7 +11,7 @@
     * [Companion Item](2.7. Companion Item)
     * [Names](2.8. Names)
     * [Boss Monsters](2.9. Boss Monsters)
-    * [All Monsters](2.A. All Monsters)
+    * [Normal Monsters](2.A. Normal Monsters)
     * [Game Mechanics](2.B. Game Mechanics)
     * [Skills](2.C. Skills)
  
